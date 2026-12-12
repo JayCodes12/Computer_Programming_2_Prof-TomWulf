@@ -1,0 +1,4 @@
+An error occurred.
+The program crashed.
+Another error was found.
+Everything was fixed.

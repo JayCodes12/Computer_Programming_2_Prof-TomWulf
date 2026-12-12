@@ -1,0 +1,4 @@
+Java is fun.
+I like programming in Java.
+Python is also popular.
+Streams are useful.
